@@ -1,6 +1,6 @@
 cask "lets-stretch" do
   version "1.0.0"
-  sha256 "4e02cb15d5b799aaf29ce016c5628c2be586a1b113b0a4d828204b5331706d38"
+  sha256 "99bc94be4a2d108ef43c5ff9e44a347630860e5e7200741776138b900e650307"
 
   url "https://github.com/lucasprim/lets-stretch/releases/download/v#{version}/LetsStretch.zip"
   name "Let's Stretch"
